@@ -1,4 +1,4 @@
-# meemoo Organization API V2 { #introduction }
+# meemoo Organization API V2
 
 Documentation for meemoo's Organization API V2. This API provides access to
 information about organizations and people within the meemoo context, such as
@@ -7,7 +7,7 @@ account managers, and meemoo personnel. It is a
 [GraphQL API](https://graphql.org/) that conforms to the
 [October 2021 specification](https://spec.graphql.org/October2021/).
 
-## Authentication { #introduction-item-0 }
+## Authentication
 
 This API uses authentication via [JSON Web Tokens (JWT)](https://jwt.io/). You
 can request a JWT using your meemoo username and password:
@@ -27,7 +27,7 @@ can request a JWT using your meemoo username and password:
     curl -v https://services.viaa.be/organisation_v2/?jwtauth="eyJ0eXAiOiJKV1......tbjz4-r4"
     ```
 
-## GET request { #introduction-item-1 }
+## GET request
 
 A GraphQL GET request contains the GraphQL query in the `query` query string:
 
@@ -36,7 +36,7 @@ curl -v 'https://services-qas.viaa.be/organisation_v2?query=<graphql_query>'
 curl -v 'https://services.viaa.be/organisation_v2?query=<graphql_query>'
 ```
 
-## POST request { #introduction-item-2 }
+## POST request
 
 A GraphQL POST request expects a JSON-encoded payload and the
 `Content-Type: application/json` header:
@@ -49,19 +49,19 @@ A GraphQL POST request expects a JSON-encoded payload and the
 }
 ```
 
-## Testing { #introduction-item-3 }
+## Testing
 
 The QAS API also serves [GraphQL Playground](https://github.com/graphql/graphql-playground)
 at <https://services-qas.viaa.be/organisation_v2>. Authentication is required.
 
-## Queries { #group-Operations-Queries }
+## Queries
 
 - <a id="query-contentpartners"></a>`contentpartners`
 - <a id="query-organizations"></a>`organizations`
 - <a id="query-persons"></a>`persons`
 - <a id="query-schools"></a>`schools`
 
-## Types { #group-Types }
+## Types
 
 - `Query`
 - <a id="definition-Boolean"></a>`Boolean`

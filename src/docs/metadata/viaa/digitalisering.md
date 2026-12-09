@@ -695,7 +695,6 @@ Het aantal geluidssporen dat op de drager werd vastgelegd.
 
 ## PID
 
-<a id="pid"></a>
 
 De *Persistent Identifier*. Een door meemoo toegekende unieke naam.
 

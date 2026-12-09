@@ -85,7 +85,6 @@ De naam van de sub CP die gekoppeld is aan de hoofd CP (enkel van toepassing ind
 
 ## Hoofd lokale CP ID
 
-<a id="dc_identifier_localid"></a>
 
 De hoofd ID van de oorspronkelijke drager of het *born digital* item. Dit is de registratiecode die het meest courant wordt gebruikt door de CP binnen ***het eigen*** archief- of collectiemanagementsysteem.
 
@@ -114,8 +113,6 @@ Het kan gebeuren dat voor sommige objecten de CP geen relevante ID of registrati
 ```
 
 ## Overige lokale CP ID
-
-<a id="dc_identifier_localids"></a>
 
 Eventuele alternatieve ID's van de oorspronkelijke drager of het *born digital* item, gebruikt door de CP binnen het eigen archief- of collectiebeheerssysteem.
 
@@ -313,7 +310,7 @@ De relatiemetadatavelden in het meemoo datamodel worden gebruikt om de formele r
 
 **Datatype**
 
-:   [PID](#pid) of [dc_identifier_localid](#dc_identifier_localid) in de vorm `dc_identifier_localid:<id>`
+:   [PID](datatypes.md#pid-persistente-id) of [dc_identifier_localid](#hoofd-lokale-cp-id) in de vorm `dc_identifier_localid:<id>`
 
 **Verplichting**
 
@@ -334,7 +331,7 @@ De relatiemetadatavelden in het meemoo datamodel worden gebruikt om de formele r
 
 **Datatype**
 
-:   [PID](#pid) of [dc_identifier_localid](#dc_identifier_localid) in de vorm `dc_identifier_localid:<id>`
+:   [PID](datatypes.md#pid-persistente-id) of [dc_identifier_localid](#hoofd-lokale-cp-id) in de vorm `dc_identifier_localid:<id>`
 
 **Verplichting**
 
@@ -355,7 +352,7 @@ In dit veld worden verwante digitale objecten (PIDs) aangegeven.
 
 **Datatype**
 
-:   [PID](#pid) of [dc_identifier_localid](#dc_identifier_localid) in de vorm `dc_identifier_localid:<id>`
+:   [PID](datatypes.md#pid-persistente-id) of [dc_identifier_localid](#hoofd-lokale-cp-id) in de vorm `dc_identifier_localid:<id>`
 
 **Verplichting**
 
@@ -376,7 +373,7 @@ In dit veld worden versies van digitale objecten (PIDs) aangegeven. (vb. Dubbele
 
 **Datatype**
 
-:   [PID](#pid) of [dc_identifier_localid](#dc_identifier_localid) in de vorm `dc_identifier_localid:<id>`
+:   [PID](datatypes.md#pid-persistente-id) of [dc_identifier_localid](#hoofd-lokale-cp-id) in de vorm `dc_identifier_localid:<id>`
 
 **Verplichting**
 
@@ -727,8 +724,6 @@ _Bij het verrijken van de metadata kan het voorvallen dat de titel die tijdens d
 
 ## Datum creatie
 
-<a id="dcterms_created"></a>
-
 De datum waarop de inhoud van het object werd gecreëerd.
 
 _Bij de mapping naar het meemoo datamodel wordt de creatiedatum ook gemapt naar het veld `<date>`. Dit metadataveld verwacht een exacte datum om zo ook een facet toe te kunnen voegen in de zoekinterface. Bijkomend wordt hierdoor het item ook zichtbaar op de tijdslijn in de meemoo archiefwebsite._
@@ -742,7 +737,7 @@ _Indien onbekend wordt de datum van de creatie van de analoge drager (verplicht 
 
 **Datatype**
 
-:   [Extended Date Time Format (EDTF)](datatypes.md#edtf)
+:   [Extended Date Time Format (EDTF)](datatypes.md#extended-date-time-format-edtf)
 
 **Verplichting**
 
@@ -759,8 +754,6 @@ _Indien onbekend wordt de datum van de creatie van de analoge drager (verplicht 
 
 ## Datum uitgave / uitzending
 
-<a id="dcterms_issued"></a>
-
 De datum waarop het item is uitgegeven of uitgezonden.
 
 
@@ -770,7 +763,7 @@ De datum waarop het item is uitgegeven of uitgezonden.
 
 **Datatype**
 
-:   [Extended Date Time Format (EDTF)](datatypes.md#edtf)
+:   [Extended Date Time Format (EDTF)](datatypes.md#extended-date-time-format-edtf)
 
 **Verplichting**
 
@@ -787,8 +780,6 @@ De datum waarop het item is uitgegeven of uitgezonden.
 # Productie
 
 ## Maker
-
-<a id="dc_creators"></a>
 
 De persoon of instelling die (in hoofdzaak) verantwoordelijk is voor de creatie van de inhoud van het item.
 
@@ -1120,8 +1111,6 @@ Aan de hand van een gecontroleerde lijst kan de rol van de bijdrager worden gesp
 
 ## Publisher
 
-<a id="publisher"></a>
-
 De entiteit in hoofdzaak verantwoordelijk voor het verdelen en het toegankelijk maken van een item voor derden door omroep, verkoop, verhuur,...
 
 **XML element**
@@ -1148,7 +1137,6 @@ De entiteit in hoofdzaak verantwoordelijk voor het verdelen en het toegankelijk 
 
 ### Mogelijke sleutels
 
-
 Aan de hand van een gecontroleerde lijst kan de rol van de publisher worden gespecificeerd. meemoo biedt een standaard lijst van rollen aan. Deze kan afhankelijk van de partner worden aangepast.
 
 Indien geen van de rollen van toepassing is, kan het generieke 'Publisher' worden gebruikt, ofwel kan in overleg met meemoo de gecontroleerde lijst worden uitgebreid.
@@ -1172,8 +1160,6 @@ Indien geen van de rollen van toepassing is, kan het generieke 'Publisher' worde
 # Inhoud
 
 ## Hoofdbeschrijving
-
-<a id="dc_description"></a>
 
 Een korte, algemene omschrijving van de intellectuele inhoud van een item.
 
@@ -1199,8 +1185,6 @@ Een korte, algemene omschrijving van de intellectuele inhoud van een item.
 ```
 
 ## Lange beschrijving
-
-<a id="dc_description_lang"></a>
 
 Een gedetailleerde beschrijving van de inhoud van het object. Dit kan bijvoorbeeld door puntsgewijs de voornaamste scènes, stock-shots, aparte items... te beschrijven. Voor ondertitels is een apart veld voorzien.
 
@@ -1231,8 +1215,6 @@ Een gedetailleerde beschrijving van de inhoud van het object. Dit kan bijvoorbee
 
 ## Programmabeschrijving
 
-<a id="dc_description_programme"></a>
-
 Een korte beschrijving van het programma waar het item een onderdeel van vormt.
 
 
@@ -1253,8 +1235,6 @@ Een korte beschrijving van het programma waar het item een onderdeel van vormt.
 :   Nee
 
 ## Cast
-
-<a id="dc_description_cast"></a>
 
 Een oplijsting van de voornaamste acteurs/performers en hun respectievelijke rol.
 
@@ -1323,7 +1303,6 @@ _De transcriptie kan eventueel in de toekomst ook automatisch aangemaakt worden 
 
 ## Genre
 
-<a id="genre"></a>
 
 Omschrijving van de aard, het genre van het item adhv een gecontroleerde lijst die door meemoo beheerd wordt.
 
@@ -1466,8 +1445,6 @@ Omschrijving van de aard, het genre van het item adhv een gecontroleerde lijst d
 
 ## Object type
 
-<a id="ebu_objectType"></a>
-
 Het type uitzending (programma of item).
 
 **XML element**
@@ -1550,8 +1527,6 @@ Let wel: het betreft hier de tijdsperiode waar het item *inhoudelijk* betrekking
 
 ## Trefwoorden
 
-<a id="dc_subjects"></a>
-
 Thematische trefwoorden met betrekking tot de inhoud van het item.
 
 **XML element**
@@ -1578,8 +1553,6 @@ Thematische trefwoorden met betrekking tot de inhoud van het item.
 ```
 
 ## Taal
-
-<a id="dc_languages"></a>
 
 De (belangrijkste) taal/talen die in het item worden gesproken of gebruikt.
 
@@ -1611,8 +1584,6 @@ Het betreft de gesproken of gezongen taal, niet de taal van eventuele ondertitel
 # Rechten
 
 ## Licentie
-
-<a id="licentie"></a>
 
 Het type licentie waaronder de exploitatie (het gebruik, de reproductie en bewerking) van het item wordt bepaald. De licenties zijn zo opgesteld dat er een onderscheid gemaakt kan worden tussen het hergebruik van het object en de metadata.
 
@@ -1671,7 +1642,6 @@ Zie de [detailpagina](licenties.md) over licenties voor meer informatie over de 
 
 ## Auteursrechthouder
 
-<a id="dc_rights_rightsOwners"></a>
 
 De persoon of organisatie die de auteursrechten bezit. Dit kan de eigenlijke auteur zijn, zijn erfgenamen of een derde partij aan wie de rechten zijn overgedragen.
 
@@ -1755,7 +1725,6 @@ Tekst van de attributie of kennisgeving die bij het beeld moet verschijnen.
 
 ## Opmerkingen rechten
 
-<a id="dc_rights_comment"></a>
 
 Hier kunnen bijkomende opmerkingen en voorwaarden met betrekking tot de gebruiksrechten van toepassing op het item worden vastgelegd.
 
