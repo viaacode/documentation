@@ -175,7 +175,7 @@ Dit is de (geschatte) productiedatum van de materiële drager.
 
 **Datatype**
 
-:   [Extended Date Time Format (EDTF)](datatypes.md#edtf)
+:   [Extended Date Time Format (EDTF)](datatypes.md#extended-date-time-format-edtf)
 
 **Verplichting**
 

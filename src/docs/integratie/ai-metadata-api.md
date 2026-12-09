@@ -177,7 +177,7 @@ echo '{
 
 ## 5. Data views
 
-- Timestamps worden weergegeven in [ISO-8601](https://developer.meemoo.be/docs/metadata/viaa/datatypes.html#iso8601) waar van toepassing.
+- Timestamps worden weergegeven in [ISO-8601](../metadata/viaa/datatypes.md#iso-8601) waar van toepassing.
 - De precieze velden die je opvraagt, bepaal je zelf in je GraphQL-query.
 - Ruwe outputvelden zoals `processed_json`, `textrazor_json`,
   `transcript_json` en `audio_classification_json` zijn bedoeld voor
@@ -193,7 +193,7 @@ referentieset.
 | `cluster_uuid`          | een unieke identifier voor de cluster waartoe de match behoort |
 | `cp`                    | de unieke identifier van de content partner                  |
 | `match_score`           | de score van de match                                      |
-| `matched_time`          | het moment waarop de match gemaakt is, in [ISO-8601](https://developer.meemoo.be/docs/metadata/viaa/datatypes.html#iso8601)|
+| `matched_time`          | het moment waarop de match gemaakt is, in [ISO-8601](../metadata/viaa/datatypes.md#iso-8601)|
 | `refset_person_id`      | de refset-identifier van de gematchte persoon        |
 | `refset_person_name`    | de naam van de gematchte persoon                             |
 | `refset_person_wiki_id` | de wiki/Q-identifier van de gematchte persoon                |
@@ -218,7 +218,7 @@ Geeft resultaten terug van gezichts- en persoonsdetectie op fragmenten.
 | `n_scenes`               | het totaal aantal scènes in de task                              |
 | `perc_frames_with_faces` | het percentage aan frames met een gezicht             |
 | `pid`                    | de pid van het fragment gelinkt aan de task                     |
-| `processed_time`         | het tijdstip waarop de task verwerkt is, in [ISO-8601](https://developer.meemoo.be/docs/metadata/viaa/datatypes.html#iso8601)         |
+| `processed_time`         | het tijdstip waarop de task verwerkt is, in [ISO-8601](../metadata/viaa/datatypes.md#iso-8601)         |
 | `status`                 | de verwerkingsstatus van de task, bijvoorbeeld `succeeded` of `failed`                     |
 | `task_id`                | een unieke identifier voor de task                           |
 | `title`                  | de titel van het fragment                                    |
@@ -234,7 +234,7 @@ Geeft NER-resultaten en gerelateerde ruwe output terug.
 | `error`          | de foutmelding indien de task status `failed` is               |
 | `pid`            | de pid van het fragment gelinkt aan de task               |
 | `processed_json` | de onbewerkte output van de task in JSON-formaat                         |
-| `processed_time` | het tijdstip waarop de task verwerkt is, in [ISO-8601](https://developer.meemoo.be/docs/metadata/viaa/datatypes.html#iso8601)      |
+| `processed_time` | het tijdstip waarop de task verwerkt is, in [ISO-8601](../metadata/viaa/datatypes.md#iso-8601)      |
 | `status`         | de verwerkingsstatus van de task, bijvoorbeeld `succeeded` of `failed`                  |
 | `task_id`        | een unieke identifier voor de task                     |
 | `textrazor_json` | de onbewerkte output van textrazor                           |
@@ -252,7 +252,7 @@ Geeft speech-to-textresultaten, transcripties en aanverwante metadata terug.
 | `fragment_id`               | de unieke identifier van het fragment gelinkt aan de task        |
 | `media_object_id`           | het mediaobject-id van het fragment gelinkt aan de task          |
 | `pid`                       | de pid van het fragment gelinkt aan de task                     |
-| `processed_time`            | het tijdstip waarop de task verwerkt is, in [ISO-8601](https://developer.meemoo.be/docs/metadata/viaa/datatypes.html#iso8601)             |
+| `processed_time`            | het tijdstip waarop de task verwerkt is, in [ISO-8601](../metadata/viaa/datatypes.md#iso-8601)             |
 | `statistics`                | een reeks van Speechmatics-statistieken                      |
 | `status`                    | de verwerkingsstatus van de task, bijvoorbeeld `succeeded` of `failed`                       |
 | `task_id`                   | een unieke identifier voor de task                           |
@@ -269,11 +269,11 @@ Geeft metadata terug over personen in de referentieset.
 
 | **Veld**       | **Beschrijving**                                             |
 | :------------- | :----------------------------------------------------------- |
-| `created_at`   | het tijdstip waarop de refset-entry is aangemaakt, in [ISO-8601](https://developer.meemoo.be/docs/metadata/viaa/datatypes.html#iso8601)  |
+| `created_at`   | het tijdstip waarop de refset-entry is aangemaakt, in [ISO-8601](../metadata/viaa/datatypes.md#iso-8601)  |
 | `id`           | de unieke identifier van de refset-entry                     |
 | `label`        | een label van de refset-entry, bijvoorbeeld een naam                     |
 | `description`  | een omschrijving van de refset-entry                         |
-| `modified_at`  | het tijdstip waarop de refset-entry het laatst aangepast is, in [ISO-8601](https://developer.meemoo.be/docs/metadata/viaa/datatypes.html#iso8601) |
+| `modified_at`  | het tijdstip waarop de refset-entry het laatst aangepast is, in [ISO-8601](../metadata/viaa/datatypes.md#iso-8601) |
 | `public_links` | een lijst van publieke links van de refset-entry             |
 | `status`       | de status van de refset-entry  |
 

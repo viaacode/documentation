@@ -7,8 +7,11 @@ nav_order: 4
 
 Datatypes zijn gangbare formaten voor het neerschrijven van een datum, een tijdstip of een taal.
 
+## PID (Persistente ID)
+
+De *Persistent Identifier* van meemoo bestaande uit 10 alphanumerieke karakters.
+
 ## ISO 8601
-<a id="iso8601"></a>
 
 De [ISO 8601](http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=40874) standaard is een wijdverspreid formaat om datum en tijd te noteren.
 Dit formaat wordt gebruikt wanneer het moment _gekend_ en _exact_ is (bv. het moment van instroom).
@@ -21,11 +24,11 @@ Er zijn drie gangbare notaties:
 Een tijdzone kan worden aangeduid door het uurverschil met GMT achteraan met een `+` toe te voegen: `2004-01-01T10:10:10+05:00`
 
 Meer info vind je op de [wikipedia pagina over ISO 8601](https://nl.wikipedia.org/wiki/ISO_8601)
+
 ## Extended Date Time Format (EDTF)
-<a id="edtf"></a>
 
 Om verfijning en benaderende waarden toe te staan wordt [Extended Date Time Format (EDTF)](https://www.loc.gov/standards/datetime/) gebruikt.
-De EDTF-standaard voegt verschillende vormen van verfijning, veralgemening en benaderende waarden toe aan de [ISO 8601](#iso8601) notatie.
+De EDTF-standaard voegt verschillende vormen van verfijning, veralgemening en benaderende waarden toe aan de [ISO 8601](#iso-8601) notatie.
 Dit formaat wordt dus gebruikt wanneer het moment _ongekend_ of _inexact_ is (bv. de opname van een oude film).
 
 De EDTF-standaard is opgebouwd uit verschillende levels; een Level 0 EDTF string bestaat uit 1 van 3 features (datum, datum/tijd, of interval).
