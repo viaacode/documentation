@@ -23,9 +23,11 @@ theme:
 
 extra_css:
   - assets/stylesheets/extra.css
+  - assets/stylesheets/diagrams.css
 
 extra_javascript:
   - assets/javascripts/preview-tables.js
+  - assets/javascripts/diagrams.js
 
 plugins:
   - search:
@@ -67,6 +69,7 @@ nav:
           - Licenties: docs/metadata/viaa/licenties.md
       - Knowledge Graph:
           - docs/metadata/knowledge-graph/index.md
+          - hetarchief: docs/metadata/knowledge-graph/hetarchief/en/index.md
           - Objecten: docs/metadata/knowledge-graph/1.0.0/objects/en/index.md
           - Organisaties: docs/metadata/knowledge-graph/1.0.0/organizations/en/index.md
           - Descriptie: docs/metadata/knowledge-graph/1.1.0/description/en/index.md
